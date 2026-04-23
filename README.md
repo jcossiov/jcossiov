@@ -48,6 +48,6 @@ Specialized in leveraging **Large Language Models (LLMs)**, prompt engineering, 
 
 ### 📫 Connect with me:
 
-- **LinkedIn:** [linkedin.com/in/jesuscossio](https://linkedin.com/in/jesuscossio)
+- **LinkedIn:** [Jesus David Cossio Vergara](https://www.linkedin.com/in/jesus-david-cossio-vergara-a24b5a356/)
 - **Twitter:** [@jesuscossio](https://twitter.com/jesuscossio)
 - **Email:** [jesuskossio.04@gmail.com](mailto:jesuskossio.04@gmail.com)
