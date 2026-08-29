@@ -25,7 +25,7 @@ Tus tareas autónomas son:
 
 > Para autenticar la CLI de GitHub en la nueva máquina de forma segura:
 > * **Usuario de GitHub:** `jcossiov`
-> * **Email:** `jesus.cossio@gmail.com`
+> * **Email:** `jcossiov@unal.edu.co`
 > * Al ejecutar el script de abajo o `gh auth login`, el agente utilizará GitHub CLI con inicio de sesión vía navegador/HTTPS o leyendo tus credenciales de GitHub almacenadas.
 
 ---
