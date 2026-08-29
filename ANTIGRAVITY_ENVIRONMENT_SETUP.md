@@ -55,7 +55,7 @@ brew install node python@3.10 git gh vercel docker 2>/dev/null || true
 # 3. Configuración de Git
 echo "🔑 Configurando credenciales de Git..."
 git config --global user.name "jcossiov"
-git config --global user.email "jesus.cossio@gmail.com"
+git config --global user.email "jcossiov@unal.edu.co"
 
 if ! gh auth status &>/dev/null; then
     echo "🔑 Iniciando autenticación en GitHub..."
